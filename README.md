@@ -1,5 +1,7 @@
 # Focus Dark
 
+![Focus Dark on Omarchy](preview.png)
+
 An [Omarchy](https://omarchy.org/) theme based on the palette of **Dark Modern**, the default dark theme of Visual Studio Code. Its light companion is [Focus Light](https://github.com/felipeazvedo/omarchy-focus-light-theme).
 
 > This is an unofficial community theme. It is not affiliated with, sponsored by, or endorsed by Microsoft. Visual Studio Code and VS Code are trademarks of Microsoft Corporation.
